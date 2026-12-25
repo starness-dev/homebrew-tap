@@ -1,28 +1,28 @@
 class Starness < Formula
   desc "Statically typechecked Starlark Harel statechart engine"
   homepage "https://github.com/starness-dev/starness"
-  version "0.4.0"
+  version "0.4.1-rc1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/starness-dev/starness/releases/download/v0.4.0/starness-aarch64-apple-darwin.tar.gz"
-      sha256 "b4eb5c766f23bf3beb6f273218529a3f104339fe5f587ea76ec0c5058a501681"
+      url "https://github.com/starness-dev/starness/releases/download/v0.4.1-rc1/starness-aarch64-apple-darwin.tar.gz"
+      sha256 "3fe634c114619b06a8367de629544391cf979a0d23c939d61dfc23ffff80bbf5"
     end
     on_intel do
-      url "https://github.com/starness-dev/starness/releases/download/v0.4.0/starness-x86_64-apple-darwin.tar.gz"
-      sha256 "f89c8b307fecf3a8148cdb6c3cb9355c7afb4cc067c333e9b0b25b576b872262"
+      url "https://github.com/starness-dev/starness/releases/download/v0.4.1-rc1/starness-x86_64-apple-darwin.tar.gz"
+      sha256 "f778dbdbbfd436d2d27ea8b5529a95651d07dfc328b1e8955f36226961bb348d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/starness-dev/starness/releases/download/v0.4.0/starness-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b6cc88f393f98938580c3f54c57631659a730eb69e8bebb513d41acacd6e5058"
+      url "https://github.com/starness-dev/starness/releases/download/v0.4.1-rc1/starness-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "deaea5c07472769a2387989d86ed2707f3165d569efb0ab77f734daefccbd1d6"
     end
     on_intel do
-      url "https://github.com/starness-dev/starness/releases/download/v0.4.0/starness-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "04dc48ece191f5ac8f3f41231c0de8f14fa505809a7408ad8aa1103908014ccf"
+      url "https://github.com/starness-dev/starness/releases/download/v0.4.1-rc1/starness-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ba44074049ecd620664f7a3274440dd4e1ed3768e696154373489dfcd1de1bbe"
     end
   end
 
